@@ -30,6 +30,7 @@ Every link opens in a browser. Nothing to install.
 - [**1337Boy™**](https://consciousnode.github.io/1337Boy/): one file that is both a Game Boy Advance ROM and the web page that emulates it. Its timing work turned up [mgba-emu/mgba#3914](https://github.com/mgba-emu/mgba/issues/3914).
 - [**The Adjacent Possible™**](https://consciousnode.github.io/The-Adjacent-Possible/): an artificial ecosystem asking whether a finite machine can evolve open-endedly. So far, honestly, no.
 - [**Slice Suite**](https://consciousnode.github.io/Slice-of-Life/): voxel modeling, scenes, baked physics and an engine, where every voxel is a real material.
+- [**The Long Way Round**](https://consciousnode.github.io/Long-Way-Round/delivery-1/long-way-round.html): a balanced-ternary adder that takes every detour. The sum is sung as tones, solved on a Tower of Hanoi, computed by colliding billiard balls and read back by an OCR, and every stage is audited to prove none of it is faked.
 - [**GBA projects**](https://github.com/ConsciousNode/Gba-projects): GBA-Craft and *Wrongfully Accused of Stealin' From the Shogunate*.
 
 **Ternary, all the way down.** A balanced-ternary computer, from instruction set to circuit board.
