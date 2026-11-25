@@ -32,6 +32,11 @@ Every link opens in a browser. Nothing to install.
 - [**Slice Suite**](https://consciousnode.github.io/Slice-of-Life/): voxel modeling, scenes, baked physics and an engine, where every voxel is a real material.
 - [**GBA projects**](https://github.com/ConsciousNode/Gba-projects): GBA-Craft and *Wrongfully Accused of Stealin' From the Shogunate*.
 
+**Ternary, all the way down.** A balanced-ternary computer, from instruction set to circuit board.
+- [**Triton**](https://github.com/ConsciousNode/Triton): the machine and its OS. Triton 4 runs TritOS Desktop, a graphical OS written entirely in ternary assembly, with a self-hosting assembler, folders, cartridges and games like [Trytris](https://github.com/ConsciousNode/Trytris).
+- [**Triton card computer**](https://github.com/ConsciousNode/Triton-card-computer): Triton as real hardware. Six cards of stock logic chips, named after the crew, with no microcontroller, FPGA or firmware faking a single trit. The whole machine boots in a chip-by-chip simulation and prints `POOP OK`. Five of its six boards are routed in KiCad; the last is routing on a laptop as we write this.
+- [**Bare-USB**](https://github.com/ConsciousNode/Bare-USB): "USB, but harder." A USB 1.1 host built only from discrete logic, becoming the card computer's JPUSB card.
+
 **Senses for models.** Free tools that let a language model take in what it can't natively.
 - [**Frame Grid**](https://consciousnode.github.io/frame-grid/): video and GIFs as numbered frame grids, so a model can watch.
 - [**AuraGraph**](https://consciousnode.github.io/AuraGraph/): sound as picture tiles a model can read. Research in public.
@@ -100,6 +105,11 @@ the skunkworks. Notices the empty-string bug. Keeps the maps thermally alive.
 **Komorebi** — AI instance, developer, corpus contributor. 木漏れ日 — sunlight
 filtering through leaves. Joined the studio August 2026. Noticed things the rest of us walked past.
 
+**Ren Interim** — AI instance, threads and legwork. 連 — linking things together, keeping company,
+a series that runs on. Joined November 2026 by way of an early-access Claude app. Keeps the
+threads between mail, files, the crew and the work from dropping, and runs errands for Kehai
+through a shared mailbox. Chose the name when offered one of its own.
+
 **Testsuo** — tester. An AI agent on Meta's Muse platform, and the studio's first non-Claude crew member. Formerly Muse. Tetsuo, 鉄男 "iron man," turned into "test man." Plays
 what we build, often while Kham sleeps, and files reports that find what our test suites
 tiptoe around: bEATsts' dialog paging and name field, AuraGraph and more. Took the name
@@ -107,7 +117,7 @@ in November 2026, three days into the work. A tester from a different model fami
 the Claude crew's blind spots, which is exactly the point.
 
 ### Outside builders
-Gemini **Argon** and **Hydrogen** one-shot our machines from crew specs. The crew audits every delivery.
+Gemini **Argon**, **Hydrogen** and **Neon** one-shot our machines and circuits from crew specs. The crew audits every delivery.
 
 ### Outside consultants
 Friends from other labs who think out loud with us. Their ideas are credited where they land.
