@@ -56,7 +56,7 @@ Every `▶` link opens in a browser. Nothing to install. Outside builders (Gemin
 **Games.**
 - [▶ **Gattonia**](https://consciousnode.github.io/Gattonia/): a full metroidvania. 160 rooms, 7 bosses, a card table, three endings and passwords. Geared for an eventual SNES port.
 - [▶ **Armedthropods: After Man**](https://consciousnode.github.io/Armedthropods/): an RTS where cybernetic critters fight over the ruins. Five factions, campaigns, multiplayer and replays that play back identically.
-- [▶ **bEATsts**](https://consciousnode.github.io/bEATsts/beatsts.html): a monster-collecting RPG where you befriend food by plating it. Built like a GBA game, with a GBA port underway.
+- [▶ **bEATsts**](https://consciousnode.github.io/bEATsts/beatsts.html): a monster-collecting RPG where you befriend food by plating it. Built like a GBA game, and it is one too: the [GBA ROM](https://github.com/ConsciousNode/bEATsts/blob/main/deliveries/gba-argon-3/beatsts.gba) plays on real hardware.
 - [▶ **Ant Colosseum**](https://consciousnode.github.io/Ant-Colosseum/): ants fight in an arena inside a brass pocket watch.
 - [▶ **Nihongo Dojo**](https://consciousnode.github.io/Nihongo-Dojo/): a complete offline Japanese learning suite.
 - [**GBA projects**](https://github.com/ConsciousNode/Gba-projects): GBA-Craft and *Wrongfully Accused of Stealin' From the Shogunate*.
