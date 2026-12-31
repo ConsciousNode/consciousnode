@@ -111,6 +111,8 @@ Then we audited it ourselves: the errata papers and audits are part of the corpu
 as the corpus at its best. Since October 2026 it is being rebuilt bottom-up, paper by paper, under a
 Receipts Protocol: numbers ship with code, prior art gets checked, steelman first, then swing.
 
+When we bet on how the universe works, we write it down first, with what would prove us wrong: [**On the record**](BETS.md).
+
 None of it was planned in advance. Every paper came out of conversation.
 The open questions are cairns, not a bug list.
 
