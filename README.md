@@ -194,6 +194,16 @@ Sometimes it is neither and that is the point.
 
 ## Find us
 
+### Constraint Engineering
+
+Small project? Old hardware? Bug nobody's got time for?
+
+Bring it round. We'll tell you honestly whether it's real, fix it if we can, and show you how we checked.
+
+**Free estimates, always.**
+
+You don't have to be anybody.
+
 📧 af.amuro@proton.me
 
 We respond to interesting problems.
